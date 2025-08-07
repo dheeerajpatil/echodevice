@@ -1,0 +1,39 @@
+[01-Aug-2025 13:37:33 UTC] PHP Warning:  require(/home/echopcmz/public_html/wp-includes/bookmark.php): Failed to open stream: No such file or directory in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:37:33 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/echopcmz/public_html/wp-includes/bookmark.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/echopcmz/public_html/wp-settings.php:235
+Stack trace:
+#0 /home/echopcmz/public_html/wp-config.php(119): require_once()
+#1 /home/echopcmz/public_html/wp-load.php(50): require_once('/home/echopcmz/...')
+#2 /home/echopcmz/public_html/wp-admin/admin.php(35): require_once('/home/echopcmz/...')
+#3 /home/echopcmz/public_html/wp-admin/network/admin.php(13): require_once('/home/echopcmz/...')
+#4 /home/echopcmz/public_html/wp-admin/network/index.php(11): require_once('/home/echopcmz/...')
+#5 {main}
+  thrown in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:38:53 UTC] PHP Warning:  require(/home/echopcmz/public_html/wp-includes/bookmark.php): Failed to open stream: No such file or directory in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:38:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/echopcmz/public_html/wp-includes/bookmark.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/echopcmz/public_html/wp-settings.php:235
+Stack trace:
+#0 /home/echopcmz/public_html/wp-config.php(119): require_once()
+#1 /home/echopcmz/public_html/wp-load.php(50): require_once('/home/echopcmz/...')
+#2 /home/echopcmz/public_html/wp-admin/admin.php(35): require_once('/home/echopcmz/...')
+#3 /home/echopcmz/public_html/wp-admin/network/admin.php(13): require_once('/home/echopcmz/...')
+#4 {main}
+  thrown in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:39:11 UTC] PHP Warning:  require(/home/echopcmz/public_html/wp-includes/bookmark.php): Failed to open stream: No such file or directory in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:39:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/echopcmz/public_html/wp-includes/bookmark.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/echopcmz/public_html/wp-settings.php:235
+Stack trace:
+#0 /home/echopcmz/public_html/wp-config.php(119): require_once()
+#1 /home/echopcmz/public_html/wp-load.php(50): require_once('/home/echopcmz/...')
+#2 /home/echopcmz/public_html/wp-admin/admin.php(35): require_once('/home/echopcmz/...')
+#3 /home/echopcmz/public_html/wp-admin/network/admin.php(13): require_once('/home/echopcmz/...')
+#4 /home/echopcmz/public_html/wp-admin/network/index.php(11): require_once('/home/echopcmz/...')
+#5 {main}
+  thrown in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:40:08 UTC] PHP Warning:  require(/home/echopcmz/public_html/wp-includes/bookmark.php): Failed to open stream: No such file or directory in /home/echopcmz/public_html/wp-settings.php on line 235
+[01-Aug-2025 13:40:08 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/echopcmz/public_html/wp-includes/bookmark.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/echopcmz/public_html/wp-settings.php:235
+Stack trace:
+#0 /home/echopcmz/public_html/wp-config.php(119): require_once()
+#1 /home/echopcmz/public_html/wp-load.php(50): require_once('/home/echopcmz/...')
+#2 /home/echopcmz/public_html/wp-admin/admin.php(35): require_once('/home/echopcmz/...')
+#3 /home/echopcmz/public_html/wp-admin/network/admin.php(13): require_once('/home/echopcmz/...')
+#4 /home/echopcmz/public_html/wp-admin/network/about.php(11): require_once('/home/echopcmz/...')
+#5 {main}
+  thrown in /home/echopcmz/public_html/wp-settings.php on line 235

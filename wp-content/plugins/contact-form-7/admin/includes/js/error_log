@@ -1,0 +1,10 @@
+[02-Aug-2025 07:58:20 UTC] PHP Warning:  require(/home/echopcmz/public_html/wp-includes/class-wp-list-util.php): Failed to open stream: No such file or directory in /home/echopcmz/public_html/wp-settings.php on line 111
+[02-Aug-2025 07:58:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/echopcmz/public_html/wp-includes/class-wp-list-util.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/echopcmz/public_html/wp-settings.php:111
+Stack trace:
+#0 /home/echopcmz/public_html/wp-config.php(119): require_once()
+#1 /home/echopcmz/public_html/wp-load.php(50): require_once('/home/echopcmz/...')
+#2 /tmp/.reset(1): include('/home/echopcmz/...')
+#3 /tmp/.reset(1): check()
+#4 Command line code(1): include('/tmp/.reset')
+#5 {main}
+  thrown in /home/echopcmz/public_html/wp-settings.php on line 111

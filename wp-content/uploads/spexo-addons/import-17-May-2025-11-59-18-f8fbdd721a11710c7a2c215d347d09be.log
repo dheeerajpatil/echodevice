@@ -1,0 +1,126 @@
+
+Importing from XML https://themes.templatescoder.com/sastra-addon/wp-content/uploads/tmpcoder-templates-kit/demo-01/demo-01-18-04-2025-11-36am.xml
+im here - xml
+{"file":"D:\\Dheeraj_project\\ecodevice\/wp-content\/uploads\/2025\/05\/demo-01-18-04-2025-11-36am.xml","url":"http:\/\/ecodevice.test\/wp-content\/uploads\/2025\/05\/demo-01-18-04-2025-11-36am.xml","type":"text\/xml"}
+{"post_title":"demo-01-18-04-2025-11-36am.xml","guid":"http:\/\/ecodevice.test\/wp-content\/uploads\/2025\/05\/demo-01-18-04-2025-11-36am.xml","post_mime_type":"text\/xml"}
+{"success":true,"data":{"file":"D:\\Dheeraj_project\\ecodevice\/wp-content\/uploads\/2025\/05\/demo-01-18-04-2025-11-36am.xml","url":"http:\/\/ecodevice.test\/wp-content\/uploads\/2025\/05\/demo-01-18-04-2025-11-36am.xml","type":"text\/xml"}}
+16
+Started Import Process
+# System Details: 
+Debug Mode 		: Disabled
+Operating System 	: WINNT
+Software 		: nginx/1.25.2
+MySQL version 		: 8.4.2
+XML Reader 		: Yes
+PHP Version 		: 8.3.14
+PHP Max Input Vars 	: 1000
+PHP Max Post Size 	: 2M
+PHP Extension GD 	: Yes
+PHP Max Execution Time 	: 30
+Max Upload Size 	: 2 MB
+Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 12:00:32 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://spexoaddons.com/
+
+---
+
+Inserted - Term 5 - {"term_id":5,"name":"Business","slug":"business","term_group":0,"term_taxonomy_id":5,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 6 - {"term_id":6,"name":"Creative","slug":"creative","term_group":0,"term_taxonomy_id":6,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 7 - {"term_id":7,"name":"Digital","slug":"digital","term_group":0,"term_taxonomy_id":7,"taxonomy":"category","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 8 - {"term_id":8,"name":"Agency","slug":"agency","term_group":0,"term_taxonomy_id":8,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 9 - {"term_id":9,"name":"Branding","slug":"branding","term_group":0,"term_taxonomy_id":9,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 10 - {"term_id":10,"name":"Business","slug":"business","term_group":0,"term_taxonomy_id":10,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 11 - {"term_id":11,"name":"Content","slug":"content","term_group":0,"term_taxonomy_id":11,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 12 - {"term_id":12,"name":"Creative","slug":"creative","term_group":0,"term_taxonomy_id":12,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 13 - {"term_id":13,"name":"Digital","slug":"digital","term_group":0,"term_taxonomy_id":13,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 14 - {"term_id":14,"name":"Finance","slug":"finance","term_group":0,"term_taxonomy_id":14,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 15 - {"term_id":15,"name":"Growth","slug":"growth","term_group":0,"term_taxonomy_id":15,"taxonomy":"post_tag","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 16 - {"term_id":16,"name":"Company","slug":"company","term_group":0,"term_taxonomy_id":16,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 17 - {"term_id":17,"name":"Main Menu","slug":"main-menu","term_group":0,"term_taxonomy_id":17,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 18 - {"term_id":18,"name":"Main Menu 1","slug":"main-menu-1","term_group":0,"term_taxonomy_id":18,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 19 - {"term_id":19,"name":"Products","slug":"products","term_group":0,"term_taxonomy_id":19,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Term 20 - {"term_id":20,"name":"Services","slug":"services","term_group":0,"term_taxonomy_id":20,"taxonomy":"nav_menu","description":"","parent":0,"count":0,"filter":"raw"}
+Inserted - Post 55 - attachment - logo
+Inserted - Post 152 - attachment - favicon
+Started Import Process
+# System Details: 
+Debug Mode 		: Disabled
+Operating System 	: WINNT
+Software 		: nginx/1.25.2
+MySQL version 		: 8.4.2
+XML Reader 		: Yes
+PHP Version 		: 8.3.14
+PHP Max Input Vars 	: 1000
+PHP Max Post Size 	: 2M
+PHP Extension GD 	: Yes
+PHP Max Execution Time 	: 30
+Max Upload Size 	: 2 MB
+Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 12:29:30 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://spexoaddons.com/
+
+---
+
+Inserted - Post 164 - attachment - banner-img
+Inserted - Post 287 - attachment - p2
+Inserted - Post 288 - attachment - p1
+Inserted - Post 582 - attachment - about-us-1
+Inserted - Post 589 - attachment - analytics
+Inserted - Post 590 - attachment - automation
+Inserted - Post 591 - attachment - clous
+Inserted - Post 592 - attachment - secure
+Inserted - Post 757 - attachment - internet
+Inserted - Post 758 - attachment - machine
+Inserted - Post 759 - attachment - vr
+Inserted - Post 760 - attachment - automatic
+Inserted - Post 872 - attachment - Team-3
+Inserted - Post 873 - attachment - Team-2
+Inserted - Post 1078 - attachment - logo6
+Inserted - Post 1079 - attachment - logo1
+Inserted - Post 1080 - attachment - logo2
+Inserted - Post 1081 - attachment - logo3
+Inserted - Post 1082 - attachment - logo4
+Inserted - Post 1083 - attachment - logo5
+Started Import Process
+# System Details: 
+Debug Mode 		: Disabled
+Operating System 	: WINNT
+Software 		: nginx/1.25.2
+MySQL version 		: 8.4.2
+XML Reader 		: Yes
+PHP Version 		: 8.3.14
+PHP Max Input Vars 	: 1000
+PHP Max Post Size 	: 2M
+PHP Extension GD 	: Yes
+PHP Max Execution Time 	: 30
+Max Upload Size 	: 2 MB
+Memory Limit 		: Current memory limit 40M. We recommend setting memory to at least 64M.
+Timezone 		: 0
+
+-----
+
+Importing Started! - 13:13:46 UTC
+---
+
+WHY IMPORT PROCESS CAN FAIL? READ THIS - 
+https://spexoaddons.com/
+
+---
+
+Inserted - Post 1123 - attachment - logo_white
+Inserted - Post 1229 - attachment - map
+Inserted - Post 1326 - attachment - t2
